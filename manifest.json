@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Mult_URL_List",
+  "version": "1.0.0",
+  "description": "選択された複数タブのURLをまとめてコピペできる形で表示します。",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs"]
+}
